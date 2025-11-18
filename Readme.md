@@ -50,7 +50,6 @@ I believe in writing clean, human-readable code and learning continuously from r
 
 ## 📊 GitHub Stats
 
-> Replace **YOUR_GITHUB_USERNAME** with your actual username.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=NimrahMobeen&show_icons=true&theme=radical" height="160">
